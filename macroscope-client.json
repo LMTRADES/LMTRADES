@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/LMTRADES/LMTRADES/master/macroscope-client.json",
+  "client_name": "Controlled CIMD Probe",
+  "redirect_uris": ["https://client.example/cb"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "macroscope:read"
+}
